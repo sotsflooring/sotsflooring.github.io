@@ -223,7 +223,7 @@ footer .serif .ic{color:var(--gold)}
   <h2>The Gift of New Floors</h2>
   <p class="sub">Big savings, honest work, no games. Book by <b>January 31, 2027</b> and lock it in. <b class="countdown-line" data-countdown></b></p>
   <div class="deals">
-    <article class="deal reveal"><div class="big">$0.68</div><h3>LVP Install, per sq ft</h3><p>New low labor prices on every floor: LVP from $0.68, tile from $4.05, hardwood from $1.87 per sq ft. Materials at cost — you pay what we pay.</p><p class="savings">Example: 500 sq ft of LVP installed from <b>$340</b> in labor</p></article>
+    <article class="deal reveal"><div class="big">$0.68</div><h3>LVP Install, per sq ft</h3><p>New low labor prices on every floor: LVP from $0.68, tile from $4.05, hardwood from $1.15 per sq ft. Materials at cost — you pay what we pay.</p><p class="savings">Example: 500 sq ft of LVP installed from <b>$340</b> in labor</p></article>
     <article class="deal reveal"><div class="big">FREE</div><h3>Free Measures &amp; Quotes</h3><p>We come to you, measure free, and quote it straight. No pressure, no obligation.</p></article>
     <article class="deal reveal"><div class="big">25% OFF</div><h3>Drywall</h3><p>Patch, texture and finish, with free texture matching.</p><p class="savings">Example: $1,200 labor <svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-arrow-right"/></svg> <b>$900</b> with this deal</p></article>
   </div>
@@ -250,7 +250,7 @@ footer .serif .ic{color:var(--gold)}
       </div>
       <p class="fine">Estimate only — not a quote. Shows installation labor only; materials are extra and billed at cost. Final price after your free measure.</p>
       <div class="pricelist" style="margin-top:14px"><h4 style="margin:0 0 6px">Our labor prices (per sq ft)</h4>
-      <p class="fine" style="text-align:left;margin:0;line-height:1.7"><b>Install:</b> LVP / LVT $0.68–$1.40 · Laminate $1.30–$2.61 · Engineered hardwood $1.03–$2.13 · Solid hardwood $1.87–$2.28 · Carpet $0.51–$1.02 · Tile $4.05–$4.98<br><b>Tear-out:</b> Carpet &amp; pad $0.60–$0.98 · LVP, laminate or hardwood $0.92–$1.59 · Tile &amp; mortar $1.11–$1.95<br>Materials billed at cost — you pay what we pay.</p></div>
+      <p class="fine" style="text-align:left;margin:0;line-height:1.7"><b>Install:</b> LVP / LVT $0.68–$1.40 · Laminate $1.30–$2.61 · Engineered hardwood $1.15–$2.35 · Solid hardwood $2.05–$2.50 · Carpet $0.51–$1.02 · Tile $4.05–$4.98<br><b>Tear-out:</b> Carpet &amp; pad $0.60–$0.98 · LVP, laminate or hardwood $0.92–$1.59 · Tile &amp; mortar $1.11–$1.95 · <b>Travel:</b> $0.65 per mile<br>Materials billed at cost — you pay what we pay.</p></div>
       <button class="btn btn-fire" id="estCta" type="button">Lock It In With a Free Measure <svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-sword"/></svg></button>
     </div>
     <div class="panel reveal" id="visualizer" aria-labelledby="vizH">
@@ -371,7 +371,7 @@ footer .serif .ic{color:var(--gold)}
   <p class="kicker">Questions, answered straight</p>
   <h2>Before you call</h2>
   <div class="faq">
-    <details><summary>How much will my floor actually cost?</summary><p>Use the instant estimate calculator above for a ballpark, then book a free in-home measure for your exact price. Materials are billed at cost — you pay what we pay — and our labor runs about $0.68–$1.40 per sq ft for LVP, $4.05–$4.98 for tile, and $1.87–$2.28 for hardwood.</p></details>
+    <details><summary>How much will my floor actually cost?</summary><p>Use the instant estimate calculator above for a ballpark, then book a free in-home measure for your exact price. Materials are billed at cost — you pay what we pay — and our labor runs about $0.68–$1.40 per sq ft for LVP, $4.05–$4.98 for tile, and $2.05–$2.50 for hardwood.</p></details>
     <details><summary>Is the measure really free?</summary><p>Yes. We come to your home, measure, talk through options and samples, and leave you a straight quote. No pressure and no obligation — call <a href="tel:+18105256790"><b>(810) 525-6790</b></a>, calls, texts and email 12 PM–6 AM any day.</p></details>
     <details><summary>How fast can you install?</summary><p>Most single-room and whole-home installs are finished in days once materials are ready. For partners and turnovers, we promise installed within 4 days of approval — or $100 off.</p></details>
     <details><summary>What areas do you serve?</summary><p>We're based in Linden, Michigan and proudly serve homes and businesses within about a one-hour drive in every direction — including Fenton, Flint, Grand Blanc, Flushing, Davison, Lapeer, Holly, Clarkston, Pontiac, Howell, Brighton, South Lyon, Ann Arbor, Owosso and Lansing. Just outside that ring? Call and ask — we'll tell you straight.</p></details>
@@ -476,8 +476,8 @@ document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
 var $=function(id){return document.getElementById(id)};
 function money(n){return '$'+(Math.round(n/10)*10).toLocaleString('en-US')}
 var TYPES=[
- {name:'LVP',icon:'ic-plank',lo:0.68,hi:1.40},{name:'Laminate',icon:'ic-layers',lo:1.30,hi:2.61},{name:'Hardwood',icon:'ic-wood',lo:1.87,hi:2.28},
- {name:'Engineered',icon:'ic-wood',lo:1.03,hi:2.13},{name:'Carpet',icon:'ic-carpet',lo:0.51,hi:1.02},{name:'Tile',icon:'ic-tile',lo:4.05,hi:4.98}];
+ {name:'LVP',icon:'ic-plank',lo:0.68,hi:1.40},{name:'Laminate',icon:'ic-layers',lo:1.30,hi:2.61},{name:'Hardwood',icon:'ic-wood',lo:2.05,hi:2.50},
+ {name:'Engineered',icon:'ic-wood',lo:1.15,hi:2.35},{name:'Carpet',icon:'ic-carpet',lo:0.51,hi:1.02},{name:'Tile',icon:'ic-tile',lo:4.05,hi:4.98}];
 var curType=TYPES[0], chips=$('typeChips');
 TYPES.forEach(function(t,i){
  var b=document.createElement('button');b.type='button';b.className='chip';b.innerHTML='<svg class="ic" aria-hidden="true"><use href="#'+t.icon+'"/></svg><span>'+t.name+'</span>';
