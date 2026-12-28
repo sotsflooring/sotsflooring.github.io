@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sotsflooring.github.io/sitemap.xml
