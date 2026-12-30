@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10241d">
+  <meta name="description" content="Partner with Swords of the Spirit Flooring: share qualified flooring leads, get complimentary project measurements and photos, and earn a 2% bonus on collected labor for awarded jobs.">
+  <title>Flooring Partner Referrals | Swords of the Spirit Flooring</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --ink: #10241d;
+      --ink-2: #173329;
+      --ink-3: #1f4034;
+      --gold: #d8b66e;
+      --gold-soft: #f0d9a7;
+      --cream: #f7f2e7;
+      --muted: #b7c3b7;
+      --line: rgba(240, 217, 167, .22);
+      --serif: Georgia, "Times New Roman", serif;
+      --sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--ink);
+      color: var(--cream);
+      font-family: var(--sans);
+      line-height: 1.55;
+    }
+    a { color: inherit; }
+    .wrap { width: min(1120px, calc(100% - 40px)); margin: 0 auto; }
+    .topbar {
+      border-bottom: 1px solid var(--line);
+      background: rgba(12, 27, 22, .88);
+    }
+    .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+    .crest {
+      width: 38px; height: 38px; display: grid; place-items: center;
+      border: 1px solid var(--gold); border-radius: 50%; color: var(--gold);
+      font-family: var(--serif); font-size: 23px; line-height: 1;
+    }
+    .brand-name { font-family: var(--serif); letter-spacing: .14em; font-size: 12px; line-height: 1.45; text-transform: uppercase; }
+    .navlinks { display: flex; align-items: center; gap: 24px; font-size: 13px; color: var(--muted); }
+    .navlinks a { text-decoration: none; }
+    .navlinks a:hover { color: var(--gold-soft); }
+    .navlinks .nav-cta { color: var(--ink); background: var(--gold); padding: 10px 15px; border-radius: 3px; font-weight: 750; }
+    .hero {
+      position: relative; overflow: hidden;
+      padding: clamp(54px, 8vw, 102px) 0 72px;
+      background:
+        radial-gradient(ellipse at 83% 10%, rgba(216,182,110,.13), transparent 32%),
+        linear-gradient(120deg, rgba(10,25,20,.94), rgba(16,36,29,.98));
+    }
+    .hero:after {
+      content: ""; position: absolute; width: 420px; height: 420px; right: -180px; bottom: -245px;
+      border: 1px solid rgba(216,182,110,.13); transform: rotate(45deg); pointer-events: none;
+    }
+    .hero-grid { position: relative; z-index: 1; display: grid; grid-template-columns: 1.1fr .9fr; gap: 54px; align-items: center; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 10px; color: var(--gold-soft); font-size: 11px; font-weight: 800; letter-spacing: .18em; text-transform: uppercase; }
+    .eyebrow:before { content: ""; width: 30px; height: 1px; background: var(--gold); }
+    h1, h2, h3, p { margin-top: 0; }
+    h1 { margin: 18px 0 18px; font: 500 clamp(42px, 5.8vw, 70px)/1.04 var(--serif); letter-spacing: -.035em; max-width: 680px; }
+    h1 em { color: var(--gold); font-style: normal; }
+    .lead { max-width: 570px; color: #d6ddd5; font-size: 17px; }
+    .hero-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 14px; margin-top: 30px; }
+    .button { display: inline-flex; justify-content: center; align-items: center; gap: 9px; padding: 14px 20px; border: 1px solid var(--gold); border-radius: 3px; text-decoration: none; font-size: 14px; font-weight: 800; transition: transform .18s ease, background .18s ease; }
+    .button:hover { transform: translateY(-2px); }
+    .button-primary { color: #15271e; background: var(--gold); }
+    .button-secondary { color: var(--cream); background: transparent; }
+    .hero-note { margin: 16px 0 0; color: var(--muted); font-size: 12px; }
+    .offer-art { position: relative; }
+    .offer-art:before { content: ""; position: absolute; inset: -12px 12px 12px -12px; border: 1px solid rgba(216,182,110,.58); pointer-events: none; }
+    .offer-art img { display: block; position: relative; width: 100%; height: auto; border: 1px solid rgba(255,255,255,.12); box-shadow: 0 24px 60px rgba(0,0,0,.32); }
+    .image-caption { margin: 12px 0 0; color: var(--muted); font-size: 11px; letter-spacing: .02em; }
+    .proofbar { background: #e8dfcd; color: #18271e; }
+    .proof-grid { display: grid; grid-template-columns: repeat(3, 1fr); }
+    .proof-item { padding: 20px 26px; border-right: 1px solid rgba(16,36,29,.14); }
+    .proof-item:last-child { border: 0; }
+    .proof-item strong { display: block; color: #18271e; font: 600 19px/1.25 var(--serif); }
+    .proof-item span { display: block; margin-top: 3px; font-size: 11px; font-weight: 750; letter-spacing: .09em; text-transform: uppercase; opacity: .72; }
+    section { padding: 82px 0; }
+    .section-head { max-width: 650px; margin-bottom: 34px; }
+    .section-head h2 { margin: 12px 0; font: 500 clamp(33px, 4vw, 48px)/1.1 var(--serif); letter-spacing: -.025em; }
+    .section-head p { margin-bottom: 0; color: var(--muted); font-size: 16px; }
+    .offer-section { background: #f3eee3; color: #14251e; }
+    .offer-section .eyebrow { color: #6b5428; }
+    .offer-section .eyebrow:before { background: #a98036; }
+    .offer-section .section-head p { color: #526054; }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .card { padding: 26px 24px 24px; border: 1px solid #d8d0c0; background: #fbf8f1; }
+    .step-no { display: inline-grid; width: 32px; height: 32px; place-items: center; border: 1px solid #a98036; border-radius: 50%; color: #795d29; font: 17px var(--serif); }
+    .card h3 { margin: 18px 0 9px; font: 600 23px/1.15 var(--serif); }
+    .card p { margin: 0; color: #526054; font-size: 14px; }
+    .bonus { margin-top: 16px; padding: 25px 27px; display: grid; grid-template-columns: 1fr auto; gap: 24px; align-items: center; color: var(--cream); background: var(--ink-2); border-left: 4px solid var(--gold); }
+    .bonus h3 { margin: 0 0 7px; color: var(--gold-soft); font: 600 23px/1.2 var(--serif); }
+    .bonus p { margin: 0; color: #d3dbd2; font-size: 14px; }
+    .bonus-mark { white-space: nowrap; color: var(--gold); font: 500 clamp(38px, 5vw, 62px)/1 var(--serif); }
+    .terms { margin: 18px 0 0; padding: 17px 20px; background: #e8e1d3; color: #4e554d; font-size: 12px; }
+    .terms strong { color: #26362b; }
+    .steps-section { background: var(--ink-2); }
+    .step-row { display: grid; grid-template-columns: 1fr 1fr; gap: 34px; align-items: start; }
+    .step-list { display: grid; gap: 0; }
+    .step { display: grid; grid-template-columns: 42px 1fr; gap: 15px; padding: 19px 0; border-bottom: 1px solid var(--line); }
+    .step:first-child { padding-top: 0; }
+    .step:last-child { border: 0; }
+    .step .step-no { border-color: var(--gold); color: var(--gold-soft); }
+    .step h3 { margin: 0 0 4px; font: 600 20px/1.25 var(--serif); }
+    .step p { margin: 0; color: var(--muted); font-size: 13px; }
+    .callout { padding: 28px; border: 1px solid var(--line); background: rgba(255,255,255,.025); }
+    .callout .quote-mark { color: var(--gold); font: 54px/.8 var(--serif); }
+    .callout p { margin: 17px 0 0; font: 22px/1.4 var(--serif); }
+    .callout small { display: block; margin-top: 18px; color: var(--muted); font-size: 12px; }
+    .form-section { background: #f3eee3; color: #14251e; }
+    .form-section .section-head p { color: #526054; }
+    .form-shell { display: grid; grid-template-columns: .72fr 1.28fr; gap: 44px; align-items: start; }
+    .contact-panel { padding: 25px; color: var(--cream); background: var(--ink-2); }
+    .contact-panel h3 { margin: 0 0 10px; color: var(--gold-soft); font: 600 24px/1.2 var(--serif); }
+    .contact-panel p { margin: 0 0 20px; color: #d1d9d0; font-size: 13px; }
+    .contact-line { padding: 12px 0; border-top: 1px solid var(--line); font-size: 13px; }
+    .contact-line span { display: block; margin-bottom: 2px; color: var(--muted); font-size: 10px; letter-spacing: .1em; text-transform: uppercase; }
+    .contact-line a { color: var(--gold-soft); text-decoration: none; }
+    form { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .field { display: grid; gap: 6px; }
+    .field-full { grid-column: 1 / -1; }
+    label { color: #27382c; font-size: 12px; font-weight: 800; }
+    input, textarea, select { width: 100%; border: 1px solid #cfc7b8; border-radius: 2px; padding: 12px; background: #fffdf8; color: #18271e; font: 14px var(--sans); }
+    input:focus, textarea:focus, select:focus { outline: 2px solid #a98036; outline-offset: 1px; }
+    textarea { min-height: 112px; resize: vertical; }
+    .consent { display: flex; align-items: flex-start; gap: 10px; padding: 12px; background: #e8e1d3; }
+    .consent input { width: 16px; height: 16px; margin: 2px 0 0; accent-color: #5d6b4c; flex: none; }
+    .consent label { color: #50594e; font-size: 11px; line-height: 1.45; font-weight: 600; }
+    .submit-row { display: flex; align-items: center; flex-wrap: wrap; gap: 14px; grid-column: 1 / -1; }
+    button { cursor: pointer; font-family: inherit; }
+    .form-hint { margin: 0; color: #647064; font-size: 11px; }
+    #form-status { grid-column: 1/-1; min-height: 20px; margin: 0; color: #324a37; font-size: 12px; }
+    footer { padding: 30px 0; border-top: 1px solid var(--line); background: #0c1b16; }
+    .foot { display: flex; justify-content: space-between; align-items: center; gap: 18px; color: var(--muted); font-size: 11px; }
+    .foot a { color: var(--gold-soft); text-decoration: none; }
+    @media (max-width: 800px) {
+      .hero-grid, .step-row, .form-shell { grid-template-columns: 1fr; }
+      .hero-grid { gap: 38px; }
+      .offer-art { max-width: 650px; }
+      .form-shell { gap: 24px; }
+      .cards { grid-template-columns: 1fr; }
+      .proof-item { padding: 16px 12px; }
+      .proof-item strong { font-size: 16px; }
+      .proof-item span { font-size: 9px; }
+      .navlinks { gap: 13px; }
+      .navlinks a:not(.nav-cta) { display: none; }
+    }
+    @media (max-width: 520px) {
+      .wrap { width: min(100% - 30px, 1120px); }
+      .nav { min-height: 68px; }
+      .brand-name { font-size: 10px; }
+      .navlinks .nav-cta { padding: 9px 11px; font-size: 11px; }
+      .hero { padding: 48px 0 52px; }
+      h1 { font-size: 44px; }
+      .lead { font-size: 15px; }
+      section { padding: 58px 0; }
+      .proof-grid { grid-template-columns: 1fr; }
+      .proof-item { padding: 12px 16px; border-right: 0; border-bottom: 1px solid rgba(16,36,29,.14); }
+      .proof-item:last-child { border: 0; }
+      .bonus { grid-template-columns: 1fr; gap: 12px; padding: 21px; }
+      .bonus-mark { font-size: 46px; }
+      form { grid-template-columns: 1fr; }
+      .field-full, .submit-row, #form-status { grid-column: 1; }
+      .submit-row { align-items: flex-start; flex-direction: column; }
+      .foot { align-items: flex-start; flex-direction: column; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .button { transition: none; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap nav">
+      <a class="brand" href="#top" aria-label="Swords of the Spirit Flooring partner referrals home">
+        <span class="crest" aria-hidden="true">✦</span>
+        <span class="brand-name">Swords of the<br>Spirit Flooring</span>
+      </a>
+      <nav class="navlinks" aria-label="Main navigation">
+        <a href="#offer">Partner offer</a>
+        <a href="#how">How it works</a>
+        <a class="nav-cta" href="#refer">Refer a project</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="eyebrow">A flooring partner offer</span>
+          <h1>A better way to prepare <em>flooring estimates.</em></h1>
+          <p class="lead">Send at least one qualified flooring lead each week. We’ll provide complimentary on-site measurements and project-area photos for your referred projects—so you can prepare your own estimate.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#refer">Submit a flooring lead <span aria-hidden="true">↗</span></a>
+            <a class="button button-secondary" href="tel:+18105256790">Call (810) 525-6790</a>
+          </div>
+          <p class="hero-note">Serving within about an hour of Linden, Michigan.</p>
+        </div>
+        <figure class="offer-art">
+          <img src="referral-offer.webp" width="2496" height="1664" alt="Swords of the Spirit Flooring partner offer: one qualified flooring lead each week, complimentary on-site measurements and project-area photos, and a 2% referral bonus on collected labor for an awarded job.">
+          <figcaption class="image-caption">Partner offer · Swords of the Spirit Flooring · Linden, Michigan</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="proofbar" aria-label="Partner offer summary">
+      <div class="wrap proof-grid">
+        <div class="proof-item"><strong>At least one</strong><span>Qualified lead each week</span></div>
+        <div class="proof-item"><strong>Complimentary</strong><span>On-site measures + project photos</span></div>
+        <div class="proof-item"><strong>2% of collected labor</strong><span>Bonus after customer payment</span></div>
+      </div>
+    </div>
+
+    <section class="offer-section" id="offer">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">The partner offer</span>
+          <h2>Good project details make a better estimate.</h2>
+          <p>Make the introduction. We’ll document the project area, and you can use the measurements and photos to prepare your own estimate.</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <span class="step-no" aria-hidden="true">01</span>
+            <h3>Send a qualified lead</h3>
+            <p>Partners send at least one qualified flooring lead each week. Share the project basics and the best way to reach the customer.</p>
+          </article>
+          <article class="card">
+            <span class="step-no" aria-hidden="true">02</span>
+            <h3>Get measurements &amp; photos</h3>
+            <p>For referred flooring projects, we provide unlimited complimentary on-site measurements and project-area photos.</p>
+          </article>
+          <article class="card">
+            <span class="step-no" aria-hidden="true">03</span>
+            <h3>Prepare your estimate</h3>
+            <p>You prepare your own estimate from the project information. A referral is an opportunity—not a guarantee of awarded work.</p>
+          </article>
+        </div>
+        <div class="bonus">
+          <div>
+            <h3>Earn a referral bonus when a job is awarded.</h3>
+            <p>The bonus is calculated only on labor actually collected for a job awarded from your lead, and is payable only after the customer pays.</p>
+          </div>
+          <div class="bonus-mark" aria-label="2 percent">2%</div>
+        </div>
+        <p class="terms"><strong>Important:</strong> No commission applies to materials or to leads that do not become jobs. Leads are not guaranteed work. The 2% referral bonus applies only to labor actually collected for an awarded job from the partner’s lead and is payable only after customer payment.</p>
+      </div>
+    </section>
+
+    <section class="steps-section" id="how">
+      <div class="wrap step-row">
+        <div>
+          <div class="section-head">
+            <span class="eyebrow">Simple by design</span>
+            <h2>From introduction to estimate.</h2>
+            <p>Use the referral form to send the project basics. We’ll follow up about the site visit; your team handles its own estimate.</p>
+          </div>
+          <div class="step-list">
+            <article class="step"><span class="step-no">1</span><div><h3>Introduce the project</h3><p>Share the customer’s contact, project town, flooring scope, and any helpful notes.</p></div></article>
+            <article class="step"><span class="step-no">2</span><div><h3>We measure and photograph</h3><p>We arrange the complimentary on-site visit for the referred flooring project.</p></div></article>
+            <article class="step"><span class="step-no">3</span><div><h3>You prepare your estimate</h3><p>Use the project-area measurements and photos as you prepare your own estimate.</p></div></article>
+          </div>
+        </div>
+        <aside class="callout">
+          <span class="quote-mark" aria-hidden="true">“</span>
+          <p>Clear measurements. Useful project photos. A straightforward referral bonus when labor is collected.</p>
+          <small>Swords of the Spirit Flooring · Floors built on the Rock</small>
+        </aside>
+      </div>
+    </section>
+
+    <section class="form-section" id="refer">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Send a referral</span>
+          <h2>Tell us about the flooring project.</h2>
+          <p>Enter the project basics below. The button opens a pre-filled email draft addressed to Swords of the Spirit Flooring; send that email to submit the referral.</p>
+        </div>
+        <div class="form-shell">
+          <aside class="contact-panel">
+            <h3>Partner referrals</h3>
+            <p>Serving homes and businesses within about an hour of Linden, Michigan. Questions about the partner offer? Get in touch.</p>
+            <div class="contact-line"><span>Call or text</span><a href="tel:+18105256790">(810) 525-6790</a></div>
+            <div class="contact-line"><span>Email</span><a href="mailto:swordsofthespiritllc@gmail.com">swordsofthespiritllc@gmail.com</a></div>
+            <div class="contact-line"><span>Website</span><a href="https://sotsflooring.github.io/" target="_blank" rel="noopener noreferrer">sotsflooring.github.io</a></div>
+          </aside>
+          <form id="referral-form">
+            <div class="field"><label for="partner-name">Your name *</label><input id="partner-name" name="partnerName" autocomplete="name" required></div>
+            <div class="field"><label for="partner-company">Company *</label><input id="partner-company" name="partnerCompany" autocomplete="organization" required></div>
+            <div class="field"><label for="partner-contact">Your email or phone *</label><input id="partner-contact" name="partnerContact" autocomplete="email" required></div>
+            <div class="field"><label for="customer-name">Customer name *</label><input id="customer-name" name="customerName" required></div>
+            <div class="field"><label for="customer-contact">Customer’s email or phone *</label><input id="customer-contact" name="customerContact" required></div>
+            <div class="field"><label for="project-town">Project town *</label><input id="project-town" name="projectTown" autocomplete="address-level2" required></div>
+            <div class="field field-full"><label for="project-details">Flooring project details *</label><textarea id="project-details" name="projectDetails" placeholder="Flooring type, rooms or approximate area, and any useful context" required></textarea></div>
+            <div class="field field-full"><label for="timing">Project timing (optional)</label><input id="timing" name="timing" placeholder="For example: planning now, soon, or a preferred date range"></div>
+            <div class="consent field-full"><input id="permission" name="permission" type="checkbox" required><label for="permission">I have the customer’s permission to share these contact details and request follow-up about this flooring project.</label></div>
+            <div class="submit-row">
+              <button class="button button-primary" type="submit">Prepare referral email <span aria-hidden="true">↗</span></button>
+              <p class="form-hint">Your entries are used to create an email draft; this page does not store submissions.</p>
+            </div>
+            <p id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <span>© <span id="year">2026</span> Swords of the Spirit Flooring · Linden, Michigan</span>
+      <span>Floors built on the Rock. · <a href="tel:+18105256790">(810) 525-6790</a></span>
+    </div>
+  </footer>
+
+  <script>
+    const form = document.getElementById('referral-form');
+    const status = document.getElementById('form-status');
+    document.getElementById('year').textContent = new Date().getFullYear();
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      if (!form.reportValidity()) return;
+      const values = Object.fromEntries(new FormData(form).entries());
+      const subject = `Partner flooring referral — ${values.projectTown}`;
+      const body = [
+        'SWORDS OF THE SPIRIT FLOORING — PARTNER REFERRAL',
+        '',
+        'PARTNER',
+        `Name: ${values.partnerName}`,
+        `Company: ${values.partnerCompany}`,
+        `Contact: ${values.partnerContact}`,
+        '',
+        'CUSTOMER / PROJECT',
+        `Customer: ${values.customerName}`,
+        `Customer contact: ${values.customerContact}`,
+        `Project town: ${values.projectTown}`,
+        `Flooring project details: ${values.projectDetails}`,
+        `Project timing: ${values.timing || 'Not provided'}`,
+        '',
+        'Customer permission to share contact details and request project follow-up: confirmed by referring partner.'
+      ].join('\n');
+      window.location.href = `mailto:swordsofthespiritllc@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      status.textContent = 'Your email app should open with the referral details filled in. Send the email to submit the lead.';
+    });
+  </script>
+</body>
+</html>
