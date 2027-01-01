@@ -315,10 +315,10 @@ footer a:hover{color:var(--gold3)}
 }
 </style>
 </head>
-<body id="top">
+<body id="top" class="ny-on">
 <a class="skip" href="#main">Skip to content</a>
 <header id="siteHeader">
- <div class="ny-banner" id="nyBanner" role="region" aria-label="Happy New Year prayer" hidden>
+ <div class="ny-banner" id="nyBanner" role="region" aria-label="Happy New Year prayer">
   <h2>Happy New Year 2027!</h2>
   <p>Lord, bless every home we enter this year. May Your peace rest on every family, and may every floor we lay be built on the Rock. In Jesus&rsquo; name, Amen.</p>
   <p class="ny-verse">&ldquo;See, I am doing a new thing!&rdquo; &mdash; Isaiah 43:19</p>
@@ -950,9 +950,7 @@ lb.addEventListener('touchend',function(e){
  var expires=new Date('2027-02-01T04:59:59Z');
  var dismissed=false;
  try{dismissed=localStorage.getItem('nyBanner2027Dismissed')==='1'}catch(e){}
- if(new Date()>expires||dismissed){banner.remove();return}
- banner.hidden=false;
- document.body.classList.add('ny-on');
+ if(new Date()>expires||dismissed){banner.remove();document.body.classList.remove('ny-on');return}
  document.getElementById('nyClose').addEventListener('click',function(){
   banner.remove();
   document.body.classList.remove('ny-on');
